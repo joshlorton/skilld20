@@ -22,7 +22,7 @@
   align-items: center;
   padding: 3px 12px;
   margin-bottom: 6px;
-  font-family: var(--font-ui);
+  font-family: var(--font-smallcaps);
   font-variant: small-caps;
   font-size: 27px;
   font-weight: 700;
@@ -31,6 +31,7 @@
 .entry-cost {
   color: var(--mana);
   font-variant: small-caps;
+  font-family: var(--font-smallcaps);
   font-size: 27px;
   font-weight: 700;
   letter-spacing: 0.3px;
@@ -229,7 +230,7 @@
   font-size: 10px;
   padding: 1px 5px;
   border: 2px solid var(--heading-fg);
-  font-family: var(--font-ui);
+  font-family: var(--font-smallcaps);
   white-space: nowrap;
 }
 .component-rarity-abundant        { background: #1840a0; }
@@ -274,5 +275,5 @@
   align-items: center;
   padding: 5px 12px;
 }
-.variant-name { font-weight: 700; font-variant: small-caps; font-size: 15px; color: var(--heading-fg); }
+.variant-name { font-weight: 700; font-variant: small-caps; font-family: var(--font-smallcaps); font-size: 15px; color: var(--heading-fg); }
 .variant-mana { font-weight: 700; color: var(--mana); font-family: var(--font-ui); font-size: 13px; }

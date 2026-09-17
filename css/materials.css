@@ -15,7 +15,7 @@
   font-size: 23px;
   padding: 5px 12px;
   margin-bottom: 10px;
-  font-family: var(--font-ui);
+  font-family: var(--font-smallcaps);
   letter-spacing: 2px;
 }
 
@@ -233,7 +233,7 @@
   align-items: baseline;
   gap: 16px;
 }
-.spell-name  { font-weight: 700; font-variant: small-caps; font-size: 17px; color: var(--heading-fg); }
+.spell-name  { font-weight: 700; font-variant: small-caps; font-family: var(--font-smallcaps); font-size: 17px; color: var(--heading-fg); }
 .spell-level { font-size: 11px; color: var(--heading-fg); font-family: var(--font-ui); opacity: 0.8; white-space: nowrap; }
 .spell-stats { font-size: 11px; color: var(--text-muted); font-family: var(--font-ui); padding: 3px 10px; border-bottom: 1px solid var(--border); background: var(--row-odd); }
 .spell-body  { font-size: 13px; padding: 7px 10px; line-height: 1.55; background: var(--row-even); }
@@ -250,7 +250,7 @@
   padding: 6px 12px;
   background: var(--heading-bg);
   margin-bottom: 16px;
-  font-family: var(--font-ui);
+  font-family: var(--font-smallcaps);
 }
 
 /* ── Repeatable group field editor (GroupFieldEditor) ─────────

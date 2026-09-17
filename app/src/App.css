@@ -105,6 +105,7 @@ textarea.mat-edit-input { resize: vertical; min-height: 44px; }
 
 .mat-detail-name {
   font-variant: small-caps;
+  font-family: var(--font-smallcaps);
   font-weight: 900;
   font-size: 23px;
   letter-spacing: 1px;
