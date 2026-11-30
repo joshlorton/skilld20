@@ -12,8 +12,9 @@ just hand-written HTML/CSS/JS and hand-maintained JSON data files.
 
 - No build step. Open any `.html` file directly or serve the repo root with any static file server.
 - Pushing does not publish. The live site is published only by running the manual "Deploy to GitHub Pages"
-  workflow (`.github/workflows/deploy-pages.yml`), which builds the React app in `app/` and swaps it in for
-  `materials.html`, `rituals.html` and `crafting.html`.
+  workflow (`.github/workflows/deploy-pages.yml`). Since 2026-11-30 it publishes only the "moved" pages
+  built by `scripts/moved-site.sh`, which redirect every old address to https://skilld20.app (v3); the
+  pages, scripts, `app/` and `data/` described below are an archive and are no longer served.
 - `main` is the only branch in use. Don't create long-lived side branches for this project.
 - `index.html` is a static landing page (no JS, no GitHub read/write) with a hero blurb and nav cards
   linking to each section. It intentionally does **not** include `scripts/shared.js` — that script's
