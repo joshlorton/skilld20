@@ -11,7 +11,9 @@ just hand-written HTML/CSS/JS and hand-maintained JSON data files.
 ## Running / deploying
 
 - No build step. Open any `.html` file directly or serve the repo root with any static file server.
-- GitHub Pages deploys straight from `main` root on push — there is no CI step to trigger.
+- Pushing does not publish. The live site is published only by running the manual "Deploy to GitHub Pages"
+  workflow (`.github/workflows/deploy-pages.yml`), which builds the React app in `app/` and swaps it in for
+  `materials.html`, `rituals.html` and `crafting.html`.
 - `main` is the only branch in use. Don't create long-lived side branches for this project.
 - `index.html` is a static landing page (no JS, no GitHub read/write) with a hero blurb and nav cards
   linking to each section. It intentionally does **not** include `scripts/shared.js` — that script's
@@ -44,8 +46,9 @@ sidebar, modal, buttons); page-specific CSS files hold only that section's conte
 ### Read-only since 2026-11-30: editing moved to SKILLd20 v3
 
 The rules data is now kept and edited in SKILLd20 v3 (the `skilld20-v3` repo: NestJS/Prisma/SQLite/React
-on the Pi). This site was frozen in v3's Phase 6: `READ_ONLY = true` in `scripts/shared.js` ignores and
-clears any saved token, so every edit control stays hidden, and `ghWriteFile()` refuses to write. The JSON
+on the Pi). This site was frozen in v3's Phase 6: `READ_ONLY = true` in `scripts/shared.js` (the vanilla
+pages) and in `app/src/lib/github.ts` (the React Materials/Rituals/Crafting pages) ignores and clears any
+saved token, so every edit control stays hidden, and `ghWriteFile()` refuses to write. The JSON
 in `data/` is a snapshot from the switch-over and is no longer updated. `docs/` is still live: v3's
 imports (feats, skills, origin, deities) read from it.
 

@@ -6,11 +6,21 @@ const CONFIG = {
 
 const TOKEN_KEY = 'skd20_token';
 
+// Frozen on 2026-11-30 (SKILLd20 v3, Phase 6): editing has moved to v3, so
+// this site is a read-only copy. No token is read or kept (a saved one is
+// cleared), so nothing is editable, and a GitHub write is refused outright.
+export const READ_ONLY = true;
+
 export function getToken(): string {
+  if (READ_ONLY) {
+    localStorage.removeItem(TOKEN_KEY);
+    return '';
+  }
   return localStorage.getItem(TOKEN_KEY) ?? '';
 }
 
 export function setToken(token: string): void {
+  if (READ_ONLY) return;
   if (token) localStorage.setItem(TOKEN_KEY, token);
   else localStorage.removeItem(TOKEN_KEY);
 }
@@ -69,6 +79,7 @@ export async function ghWriteFile(
   data: unknown,
   message: string,
 ): Promise<string> {
+  if (READ_ONLY) throw new Error('This site is a read-only copy; editing has moved to SKILLd20 v3');
   const json = JSON.stringify(data, null, 2);
   const bytes = new TextEncoder().encode(json);
   let binary = '';

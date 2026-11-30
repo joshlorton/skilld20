@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { getToken, setToken as persistToken, ghReadFile, saveWithConflictRetry } from './lib/github';
+import { READ_ONLY, getToken, setToken as persistToken, ghReadFile, saveWithConflictRetry } from './lib/github';
 import type { SpellEntry } from './types/materials';
 import type { TraitGroupsData } from './types/traits';
 import type { EntrySectionConfig } from './lib/entryConfig';
@@ -269,14 +269,20 @@ function App<T>({ section, subtitle, dataFile, entryConfig, categories: staticCa
             {state.status === 'loaded' && saveStatus === 'error' && 'Save error'}
             {state.status === 'loaded' && saveStatus === 'idle' && 'Loaded'}
           </span>
-          <button
-            id="btn-token"
-            className="btn btn-icon"
-            title="GitHub Token"
-            onClick={() => setModalOpen(true)}
-          >
-            ⚙
-          </button>
+          {READ_ONLY ? (
+            <span id="read-only-note" title="This site is frozen as of 2026-11-30. The rules are now kept, and edited, in SKILLd20 v3.">
+              Read-only copy
+            </span>
+          ) : (
+            <button
+              id="btn-token"
+              className="btn btn-icon"
+              title="GitHub Token"
+              onClick={() => setModalOpen(true)}
+            >
+              ⚙
+            </button>
+          )}
         </div>
       </header>
 
