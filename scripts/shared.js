@@ -54,8 +54,14 @@ const CONFIG = {
    STATE  (shared fields; each section adds its own entries/sha)
    ============================================================ */
 
+/* Frozen on 2026-11-30 (SKILLd20 v3, Phase 6): editing has moved to v3, so
+   this site is a read-only copy. With READ_ONLY on, no token is read or kept,
+   every edit control stays hidden (they all need a token), and a GitHub write
+   is refused outright. */
+const READ_ONLY = true;
+
 const state = {
-  token        : localStorage.getItem('skd20_token') || '',
+  token        : READ_ONLY ? '' : (localStorage.getItem('skd20_token') || ''),
   currentIndex : -1,
   dirty        : false,
   mode         : 'view',   // 'view' | 'edit' | 'traits' | section-defined modes
@@ -140,6 +146,7 @@ async function ghReadFile(path) {
  * Throws with .status === 409 on conflict so callers can retry.
  */
 async function ghWriteFile(path, sha, data, message) {
+  if (READ_ONLY) throw new Error('This site is a read-only copy; editing has moved to SKILLd20 v3');
   const json    = JSON.stringify(data, null, 2);
   const enc     = new TextEncoder().encode(json);
   let   bin     = ''; enc.forEach(b => bin += String.fromCharCode(b));
@@ -691,6 +698,14 @@ function buildTraitsManagerPanel() {
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+
+  // Read-only copy: forget any saved token, swap the token button for a note.
+  if (READ_ONLY) {
+    localStorage.removeItem('skd20_token');
+    const tokenBtn = document.getElementById('btn-token');
+    tokenBtn.style.display = 'none';
+    tokenBtn.insertAdjacentElement('beforebegin', el('span', { id: 'read-only-note', title: 'This site is frozen as of 2026-11-30. The rules are now kept, and edited, in SKILLd20 v3.' }, 'Read-only copy'));
+  }
 
   // Active nav link -- matches current filename; handles trailing-slash roots
   const page = window.location.pathname.replace(/\/$/, '/index.html').split('/').pop() || 'index.html';

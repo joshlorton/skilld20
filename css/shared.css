@@ -237,6 +237,7 @@ body {
    STATUS BAR
    ============================================================ */
 
+#read-only-note           { font-size: 12px; color: var(--text-muted); border: 1px solid var(--border); border-radius: 4px; padding: 3px 8px; white-space: nowrap; }
 #status-text              { font-size: 12px; color: var(--text-muted); font-style: italic; min-width: 160px; text-align: right; }
 #status-text.status-ok    { color: #5cb85c; font-style: normal; }
 #status-text.status-error { color: #e05555; font-style: normal; }

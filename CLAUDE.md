@@ -41,9 +41,18 @@ status-bar messaging, action-length constants, and trait-group loading. Section 
 rendering, then call the shared GitHub helpers. `css/shared.css` holds the app chrome (topbar, nav rail,
 sidebar, modal, buttons); page-specific CSS files hold only that section's content/panel styling.
 
-### Data edits go straight to GitHub, from the browser, with no server
+### Read-only since 2026-11-30: editing moved to SKILLd20 v3
 
-This is the core mechanic to understand before touching any editing flow:
+The rules data is now kept and edited in SKILLd20 v3 (the `skilld20-v3` repo: NestJS/Prisma/SQLite/React
+on the Pi). This site was frozen in v3's Phase 6: `READ_ONLY = true` in `scripts/shared.js` ignores and
+clears any saved token, so every edit control stays hidden, and `ghWriteFile()` refuses to write. The JSON
+in `data/` is a snapshot from the switch-over and is no longer updated. `docs/` is still live: v3's
+imports (feats, skills, origin, deities) read from it.
+
+### How editing worked before the freeze: straight to GitHub, from the browser, with no server
+
+This is the core mechanic to understand before touching any editing flow (all of it is off while
+`READ_ONLY` is true):
 
 - Users enter a GitHub Personal Access Token (repo scope) via the token modal; it's stored in
   `localStorage` only, never committed.
