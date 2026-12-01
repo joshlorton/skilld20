@@ -37,15 +37,22 @@ echo "$pages" | while read -r page path; do
   <meta http-equiv="refresh" content="0; url=$url">
   <link rel="canonical" href="$url">
   <meta name="robots" content="noindex">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400&family=Alegreya+Sans+SC:wght@700&display=swap" rel="stylesheet">
   <style>
     body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #020812; color: #e8e2d4; font: 18px/1.5 Lato, system-ui, sans-serif; }
     main { padding: 24px; text-align: center; }
+    h1 { font-family: 'Alegreya Sans SC', sans-serif; font-weight: 700; }
     a { color: #5fd0d8; }
+    /* The name as SKILLd20 v3 draws it: small caps, SKILL and 20 at capital
+       height, the d smaller (Alegreya Sans SC's digits are small-capital
+       height, so the 20 is enlarged). */
+    .brand-name { font-family: 'Alegreya Sans SC', sans-serif; white-space: nowrap; }
+    .brand-num { font-size: 1.255em; line-height: 0; }
   </style>
 </head>
 <body>
   <main>
-    <h1>SKILLd20 has moved</h1>
+    <h1><span class="brand-name">SKILLd<span class="brand-num">20</span></span> has moved</h1>
     <p>It now lives at <a href="$url">skilld20.app</a>.</p>
   </main>
   <script>location.replace('$url');</script>
