@@ -153,32 +153,32 @@ Steel and ithilnaur are the finest arms of Men, but Elves and Dwarves have acces
 
 | Name | Description | Notes |
 |---|---|---|
-| Adarcer | White alloy of ang (iron), glôin ("True-coal"), and durang (titanium). Extremely strong but rigid and difficult to work once forged. Can cleave iron without dulling. | Bonus: +15 |
-| Alcam ("Tin") | Soft, silvery metal normally used to make evyth (bronze). Dwarves use it to line water-basins and for decorative filigree. Elves employ it as building facings, roofing, and combine it with paer to make bronze. | — |
-| Ang ("Iron") | Pure ang is silver-white, malleable, and ductile — rare even in Moria. The more common variety is dark grey and harder. Found throughout the mines of the northern Deeps. | Bonus: –20 (pure form costs 0.005 gp/oz) |
-| Arborang | Alloy (iron/carbon/varies); high steel. | Bonus: +10 |
-| Arheled | Listed in the properties chart; description not given in the prose sections. | Bonus: +10 |
-| Borang ("Steadfast-iron" / "Steel") | Alloy of ang, morasarn (carbon), and trace metals. Strong and durable; cheaper and more pliable than adarcer. The Mírdain consider it unattractive but use it extensively. | Bonus: +5 (0.5 gp/oz) |
-| Celeb ("Silver") | Used for decorative inlays, chalices, plates, and cups. Despite its malleability, stronger than mal (gold). Prized and used extensively by the Noldor. | 30 gp/oz |
-| Celebur ("Burning Silver") | Weak uranium-like ore. Known to Dwarves, who avoid it. Required for the making of mithrarian. | 90 gp/oz |
-| Cranor ("Tree-gold") | Golden translucent resin, invented by the ancient Daen folk of the White Mountains. Made from Sorglasora sap and White Lily nectar. Nearly as hard as a diamond and highly resistant to fracture. Stores static electricity up to 1,000 volts, released as a Lightning Bolt-equivalent attack when an ungrounded object touches it. Used to entomb Dunnish chieftains. | 10,000 gp/oz |
-| Eog ("Ang Eöl" / "Eöl's Iron") | Fusion of mithril, durang (titanium), and unknown materials from an Elven recipe of the House of Eöl. Requires both the hottest and coldest forges of Khazad-dûm. Harder than adarcer, stronger than ithilnaur. Dampens Essence manipulation within a radius depending on the spellcaster. Comes in white, red, black, blue, and grey. | Approx. 0.04–2 gp/oz per chart; Bonus: +30 |
-| Evyth ("Bronze") | Alloy of alcam and paer. Used by Dwarves for decoration; traded to Men of Rhovanion as a cheap ang substitute. Favorite common metal of the Elves for building, sculpture, and decoration. | ~90,000 gp/oz per chart (likely OCR error); Bonus: –10 |
-| Galnin ("Aluminium") | Silvery-white, light, and non-tarnishing/non-corroding. Extremely rare. Dwarves consider it insubstantial; most of what they mine goes to the Noldor. Used as an undercoat for mithrarian application at Amon Lind. | 0.00005 gp/oz; Bonus: –15 |
-| Galvorn ("Shining Black") | Rarest metal in Middle-earth; first developed by Eöl. Malleable yet cut/puncture-resistant; the hardest substance when specially forged. Made partly from meteoric iron. Only Celebrimbor and Fendomë among the Eregion smiths might have rediscovered the process. | 500 gp/oz; Bonus: +40 |
-| Heled | Glass, listed in the properties chart. | Bonus: –50 |
-| Ithildin ("Moon-star") | Soft, silvery Elven metal invented by Celebrimbor, fused from mithril and other substances. Appears dull by day; glows silvery-white under moonlight and starlight. Used almost exclusively for secret inscriptions and magical purposes. May be the medium for Dwarvish Moon-letters. | 300 gp/oz; Bonus: –20 |
-| Ithilnaur ("Moon-fire") | Mithril alloyed with titanium and other metals, folded and hammered dozens of times to create an extremely strong laminate. Hard, maintains a keen edge, and somewhat flexible. Surprisingly common in Moria; rarer elsewhere. Resembles pure silver in appearance. | ~66,000 gp/oz per chart; Bonus: +20 |
-| Kregora | Extremely ductile; too malleable for weapons or jewelry, and oxidizes to a dull yellow patina. Its utility lies in blocking Mentalism, Channeling, and Essence spells from passing through surfaces lined with wire, threads, or netting of the substance. | 1,000 gp/oz; Bonus: –20 |
-| Laen ("Long Thread") | Volcanic glass. Gains rigidity with heat; must be chilled to sculpt. Natural color black or smoky; can be cleared or tinted. Treated further in Section 6.4 (Stones / Mirond). | 5 gp/oz per chart; Bonus: –5 |
-| Mal ("Gold") | Soft, non-tarnishing; does not corrode. Dwarves value it above all metals save mithril. Elves prize it as a beautiful metal and use it in strong alloys unknown to Dwarves. Mixed with mithglín to make white-gold. | 30 gp/oz; Bonus: +20 |
-| Mithglín ("Gleaming Grey" / "Platinum") | Rare, shining hue; difficult to forge, requiring high temperatures and hard labor. Resulting jewelry is more durable than gold or silver work. Often combined with mal to form workable white-gold. | 10 gp/oz; Bonus: –20 |
-| Mithin ("Pale Grey" / "Beryllium") | Rare, strong, light material used mostly in jewelry. Few smiths, even among the Elves, know how to work it. Dwarves delight in creating seemingly fragile baubles from it. | ~150,000 gp/oz per chart; Bonus: +20 |
-| Mithrarian ("Abyss of High Silver") | Legendary alloy of mithril, eog, and celebur, introduced by Annatar (Sauron in disguise) to the Gwaith-i-Mírdain. Objects coated in mithrarian float without weight, and the material resists all counter-spells. Never made in any reputable smithy; only perfected at Amon Lind in the Misty Mountains. | ~200 gp/oz per chart; Bonus: –20 |
-| Mithril ("True-silver" / "Grey Brilliance") | Shining white and malleable like silver, but never tarnishes and alloys to produce enchanted metals of incomparable quality. Always appears polished. The single known vein runs from the Seventh Deep of Moria under Barazinbar. Dwarves dug so deeply for it that they released the Balrog; no mithril came from Moria after T.A. 1980. Valued above all other metals by Dwarves and treasured by Elves and Dúnedain alike. | ~150 gp/oz per chart; Bonus: –20 |
-| Ogamur ("From Gamur") | Extremely flexible and elastic black metal, ideal for springs and impact-absorbing devices. Derived from an Eastern Dwarf-house recipe withheld from the Noldor, who must purchase it from Durin's folk. | 0.004 gp/oz; Bonus: –5 |
-| Paer ("Copper") | Reddish-gold; common and low in value. Used by Dwarves for water-troughs, basins, and evyth production. Men use it for pots, pans, gutters, statues, and roofing. The Noldor regard it more highly and use it for building and pipe-work. | 50 gp/oz; Bonus: +20 |
-| Tasarang ("Willow-iron" / "Shalk") | Bends easily with tremendous spring, but does not stretch. Extremely light — even lighter than galnin. White chalk-like ore found below limestone. More than one metalworker claims it glows. Used to make powerful bows; the material's rarity makes this impractical in most situations. | 0.15 gp/oz; Bonus: +15 (bows) |
+| Adarcer | White alloy of ang (iron), glôin ("True-coal"), and durang (titanium). Extremely strong but rigid and difficult to work once forged. Can cleave iron without dulling. | Bonus: +15; 3 gp/oz |
+| Alcam ("Tin") | Soft, silvery metal normally used to make evyth (bronze). Dwarves use it to line water-basins and for decorative filigree. Elves employ it as building facings, roofing, and combine it with paer to make bronze. | Bonus: –20; 0.0004 gp/oz |
+| Ang ("Iron") | Pure ang is silver-white, malleable, and ductile — rare even in Moria. The more common variety is dark grey and harder. Found throughout the mines of the northern Deeps. | Bonus: 0; 0.00004 gp/oz |
+| Arborang | Alloy (iron/carbon/varies); high steel. | Bonus: +10; 0.05 gp/oz |
+| Arheled | Listed in the properties chart; description not given in the prose sections. | Bonus: +10; 1 gp/oz |
+| Borang ("Steadfast-iron" / "Steel") | Alloy of ang, morasarn (carbon), and trace metals. Strong and durable; cheaper and more pliable than adarcer. The Mírdain consider it unattractive but use it extensively. | Bonus: +5; 0.005 gp/oz |
+| Celeb ("Silver") | Used for decorative inlays, chalices, plates, and cups. Despite its malleability, stronger than mal (gold). Prized and used extensively by the Noldor. | Bonus: –20; 0.5 gp/oz |
+| Celebur ("Burning Silver") | Weak uranium-like ore. Known to Dwarves, who avoid it. Required for the making of mithrarian. | Bonus: –20; 30 gp/oz |
+| Cranor ("Tree-gold") | Golden translucent resin, invented by the ancient Daen folk of the White Mountains. Made from Sorglasora sap and White Lily nectar. Nearly as hard as a diamond and highly resistant to fracture. Stores static electricity up to 1,000 volts, released as a Lightning Bolt-equivalent attack when an ungrounded object touches it. Used to entomb Dunnish chieftains. | Bonus: +15; 90 gp/oz |
+| Eog ("Ang Eöl" / "Eöl's Iron") | Fusion of mithril, durang (titanium), and unknown materials from an Elven recipe of the House of Eöl. Requires both the hottest and coldest forges of Khazad-dûm. Harder than adarcer, stronger than ithilnaur. Dampens Essence manipulation within a radius depending on the spellcaster. Comes in white, red, black, blue, and grey. | Bonus: +30; 10,000 gp/oz |
+| Evyth ("Bronze") | Alloy of alcam and paer. Used by Dwarves for decoration; traded to Men of Rhovanion as a cheap ang substitute. Favorite common metal of the Elves for building, sculpture, and decoration. | Bonus: –10; 0.04 gp/oz |
+| Galnin ("Aluminium") | Silvery-white, light, and non-tarnishing/non-corroding. Extremely rare. Dwarves consider it insubstantial; most of what they mine goes to the Noldor. Used as an undercoat for mithrarian application at Amon Lind. | Bonus: –15; 2 gp/oz |
+| Galvorn ("Shining Black") | Rarest metal in Middle-earth; first developed by Eöl. Malleable yet cut/puncture-resistant; the hardest substance when specially forged. Made partly from meteoric iron. Only Celebrimbor and Fendomë among the Eregion smiths might have rediscovered the process. | Bonus: +40; 90,000 gp/oz |
+| Heled | Glass, listed in the properties chart. | Bonus: –50; 0.00005 gp/oz |
+| Ithildin ("Moon-star") | Soft, silvery Elven metal invented by Celebrimbor, fused from mithril and other substances. Appears dull by day; glows silvery-white under moonlight and starlight. Used almost exclusively for secret inscriptions and magical purposes. May be the medium for Dwarvish Moon-letters. | Bonus: –20; 500 gp/oz |
+| Ithilnaur ("Moon-fire") | Mithril alloyed with titanium and other metals, folded and hammered dozens of times to create an extremely strong laminate. Hard, maintains a keen edge, and somewhat flexible. Surprisingly common in Moria; rarer elsewhere. Resembles pure silver in appearance. | Bonus: +20; 300 gp/oz |
+| Kregora | Extremely ductile; too malleable for weapons or jewelry, and oxidizes to a dull yellow patina. Its utility lies in blocking Mentalism, Channeling, and Essence spells from passing through surfaces lined with wire, threads, or netting of the substance. | Bonus: –20; 66,000 gp/oz |
+| Laen ("Long Thread") | Volcanic glass. Gains rigidity with heat; must be chilled to sculpt. Natural color black or smoky; can be cleared or tinted. Treated further in Section 6.4 (Stones / Mirond). | Bonus: +25; 1000 gp/oz |
+| Mal ("Gold") | Soft, non-tarnishing; does not corrode. Dwarves value it above all metals save mithril. Elves prize it as a beautiful metal and use it in strong alloys unknown to Dwarves. Mixed with mithglín to make white-gold. | Bonus: –25; 5 gp/oz |
+| Mithglín ("Gleaming Grey" / "Platinum") | Rare, shining hue; difficult to forge, requiring high temperatures and hard labor. Resulting jewelry is more durable than gold or silver work. Often combined with mal to form workable white-gold. | Bonus: +20; 30 gp/oz |
+| Mithin ("Pale Grey" / "Beryllium") | Rare, strong, light material used mostly in jewelry. Few smiths, even among the Elves, know how to work it. Dwarves delight in creating seemingly fragile baubles from it. | Bonus: +15; 10 gp/oz |
+| Mithrarian ("Abyss of High Silver") | Legendary alloy of mithril, eog, and celebur, introduced by Annatar (Sauron in disguise) to the Gwaith-i-Mírdain. Objects coated in mithrarian float without weight, and the material resists all counter-spells. Never made in any reputable smithy; only perfected at Amon Lind in the Misty Mountains. | Bonus: –20; 150,000 gp/oz |
+| Mithril ("True-silver" / "Grey Brilliance") | Shining white and malleable like silver, but never tarnishes and alloys to produce enchanted metals of incomparable quality. Always appears polished. The single known vein runs from the Seventh Deep of Moria under Barazinbar. Dwarves dug so deeply for it that they released the Balrog; no mithril came from Moria after T.A. 1980. Valued above all other metals by Dwarves and treasured by Elves and Dúnedain alike. | Bonus: +20; 200 gp/oz |
+| Ogamur ("From Gamur") | Extremely flexible and elastic black metal, ideal for springs and impact-absorbing devices. Derived from an Eastern Dwarf-house recipe withheld from the Noldor, who must purchase it from Durin's folk. | Bonus: –20; 150 gp/oz |
+| Paer ("Copper") | Reddish-gold; common and low in value. Used by Dwarves for water-troughs, basins, and evyth production. Men use it for pots, pans, gutters, statues, and roofing. The Noldor regard it more highly and use it for building and pipe-work. | Bonus: –20; 0.004 gp/oz |
+| Tasarang ("Willow-iron" / "Shalk") | Bends easily with tremendous spring, but does not stretch. Extremely light — even lighter than galnin. White chalk-like ore found below limestone. More than one metalworker claims it glows. Used to make powerful bows; the material's rarity makes this impractical in most situations. | Bonus: –5; 50 gp/oz; makes +15 bows |
 
 ### Properties of Special Minerals Chart
 
@@ -187,36 +187,36 @@ Steel and ithilnaur are the finest arms of Men, but Elves and Dwarves have acces
 **Custom Work Cost:** Multiply ounces needed by this factor (in addition to material cost) to estimate labor.
 **Custom Work Time:** Hours per ounce. Higher for unusual, fancy, or ornamental work.
 
-> Note: Several values in the chart show signs of OCR column misalignment in the scanned source. Values marked with an asterisk are uncertain and should be verified against a clean copy of the book.
+> Note: Checked against a clean copy of the book in December 2026. The scanned source staggered the chart's columns; each column lists one value per material, in the order below. Mithglín's row says "Titanium", though its text calls it platinum ("W. Platinum"); it is left as printed.
 
 | Material | Bonus | Value (gp/oz) | Cost Factor | Time (hrs/oz) | Description |
 |---|---|---|---|---|---|
-| Adarcer | +15 | 0.05 | 0.7 | 5 | Alloy (iron/carbon/titanium) |
-| Alcam | — | 1 | 0.002 | 0.3 | Tin |
-| Ang | –20 | 0.005 | 0.002 | 0.5 | Iron |
-| Arborang | +10 | — | 0.15 | 1.5 | Alloy (iron/carbon/varies), high steel |
-| Arheled | +10 | — | — | — | Alloy (iron/carbon), low steel |
-| Borang | +5 | 0.5 | 0.2 | 0.5 | Alloy (iron/carbon/varies), low steel |
-| Celeb | — | 30 | 0.05 | 1 | Silver |
-| Celebur | — | 90 | 0.01 | 0.5 | Uranium |
-| Cranor | — | 10,000 | 1,000 | 800 | Resin (nearly as hard as diamond when cured) |
-| Eog | +30 | 0.04* | 5 | 20 | Enchanted alloy (mithril/titanium/special) |
-| Evyth | –10 | 90,000* | 50 | 100 | Alloy (tin/copper), bronze |
-| Galnin | –15 | 0.00005 | 0.01 | 0.5 | Aluminium |
-| Galvorn | +40 | 500 | 300 | 300 | Enchanted alloy (meteoric iron/special) |
-| Heled | –50 | — | 0.001 | 0.1 | Glass |
-| Ithildin | –20 | 300 | 20 | 36 | Enchanted alloy (mithril/special) |
-| Ithilnaur | +20 | 66,000* | 20 | 36 | Enchanted alloy (mithril/special) |
-| Kregora | –20 | 1,000 | 600 | 60 | Enchanted alloy (mithril/gold/uranium/special) |
-| Laen | –5 | 5* | 10 | 20 | Enchanted glass |
-| Mal | +20 | 30 | 0.01 | 0.5 | Gold |
-| Mithglín | –20 | 10 | 10 | 15 | Titanium (usually alloyed) |
-| Mithin | +20 | 150,000* | 0.1 | 1 | Beryllium |
-| Mithrarian | –20 | 200* | 1,000 | 900 | Enchanted alloy (mithril/uranium/special) |
-| Mithril | –20 | 150* | 5 | 10 | Enchanted metal; True-silver |
-| Ogamur | –5 | 0.004 | 5 | 20 | Enchanted alloy; 2oz = +5 bowstring |
-| Paer | +20 | 50 | 0.001 | 0.3 | Copper |
-| Tasarang | –20 | 0.15 | 0.15 | 8 | Enchanted metal, Shalk; makes +15 bows |
+| Adarcer | +15 | 3 | 0.7 | 5 | Alloy (iron/carbon/titanium) |
+| Alcam | –20 | 0.0004 | 0.002 | 0.3 | Tin |
+| Ang | 0 | 0.00004 | 0.002 | 0.5 | Iron |
+| Arborang | +10 | 0.05 | 0.15 | 1.5 | Alloy (iron/carbon/varies), high steel |
+| Arheled | +10 | 1 | 0.2 | 0.5 | High glass (high tensile strength and heat resistance) |
+| Borang | +5 | 0.005 | 0.05 | 1 | Alloy (iron/carbon), low steel |
+| Celeb | –20 | 0.5 | 0.01 | 0.5 | Silver |
+| Celebur | –20 | 30 | 1000 | 800 | Uranium |
+| Cranor | +15 | 90 | 5 | 20 | Resin (nearly as hard as diamond when cured) |
+| Eog | +30 | 10,000 | 50 | 100 | Enchanted alloy (mithril/titanium/special) |
+| Evyth | –10 | 0.04 | 0.01 | 0.5 | Alloy (tin/copper), bronze |
+| Galnin | –15 | 2 | 0.05 | 1 | Aluminum |
+| Galvorn | +40 | 90,000 | 300 | 300 | Enchanted alloy (meteoric iron/special) |
+| Heled | –50 | 0.00005 | 0.001 | 0.1 | Glass |
+| Ithildin | –20 | 500 | 20 | 36 | Enchanted alloy (mithril/special) |
+| Ithilnaur | +20 | 300 | 20 | 36 | Enchanted alloy (mithril/special) |
+| Kregora | –20 | 66,000 | 600 | 60 | Enchanted alloy (mithril/gold/uranium/special) |
+| Laen | +25 | 1000 | 10 | 20 | Enchanted glass |
+| Mal | –25 | 5 | 0.01 | 0.5 | Gold |
+| Mithglín | +20 | 30 | 10 | 15 | Titanium (usually alloyed with other metals) |
+| Mithin | +15 | 10 | 0.1 | 1 | Beryllium |
+| Mithrarian | –20 | 150,000 | 1000 | 900 | Enchanted alloy (mithril/uranium/special) |
+| Mithril | +20 | 200 | 5 | 10 | Enchanted metal; True-silver |
+| Ogamur | –20 | 150 | 5 | 20 | Enchanted alloy, 2 oz = +5 bowstring |
+| Paer | –20 | 0.004 | 0.001 | 0.3 | Copper |
+| Tasarang | –5 | 50 | 0.15 | 8 | Enchanted metal, Shalk; makes +15 bows |
 
 ---
 
