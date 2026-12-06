@@ -35,111 +35,115 @@ Men and Dwarves use gemstones primarily as adornment for items of power rather t
 
 ## 6.2 Herbs, Plants, Panaceas & Poisons
 
-The largest material category in the book. Each entry's code in the source appears as `(climate/locale/difficulty/part-of-plant/preparation-cost)` — rendered here in plain language. Effects are MERP game mechanics as written.
+The largest material category in the book. Each entry's code is given as the book prints it (the Code column: climate, locale, difficulty and compass letters, then part-of-plant/preparation-cost) and spelled out in the Found column. Codes were checked against a better OCR copy of the plants section in December 2026; a few that copy lost at page breaks or garbled (Balaak, Boskone, Bright Blue Eyes, Harwite, Lus, Numenelos, Phacalus, Sailchas, Sweet Sorrel) were corrected from an older copy, and Boskone's and Lus's compass letters are best guesses from their texts. Effects are MERP game mechanics as written.
+
+Climate: a arid; s semi-arid; h hot and humid; m mild temperate; t cool temperate; c cold; f severe cold; e everlasting cold. Locale: G glacier/snowfield; A alpine; M mountain; H heath/scrub; C coniferous forest; D deciduous/mixed forest, or desert (the book's legend uses D for both; each herb's text decides which); J jungle/rain forest; S short grass; T tall grass; B breaks/wadis; W waste; F freshwater coasts & banks; O ocean/saltwater shores; V volcanic; U underground. Compass: U universal; NW, SW, NE, SE north-western, south-western, north-eastern, south-eastern Endor; N northern; M central; S southern; W western-most; E eastern-most. A "lvl N" after the cost is the poison's level.
 
 Difficulty of finding: Routine (+30) = 1; Easy (+20) = 2; Light (+10) = 3; Medium (0) = 4; Hard (–10) = 5; Very Hard (–20) = 6; Extremely Hard (–30) = 7; Sheer Folly (–50) = 8; Absurd (–70) = 9.
 
-| Name | Cost | Effect | Notes |
+| Name | Cost | Code | Found | Effect | Notes |
 |---|---|---|---|
-| Akbutege | 25 gp | Eating the leaf heals 1–10 hits. | Laurel-family shrub, southern wetlands. |
-| Alambas | 10 gp | Crushed-grass juice heals 4 sq ft of even 3rd-degree burns. | Succulent grass. |
-| Aloe | 5 bp | Juice heals 1–4 hits (5/dose for burns); only 20% effective on major wounds; doubles minor cut/burn healing rate; mild anesthetic. | Cultivated in gardens in the North. |
-| Arfandas | 2 sp | Poultice doubles fracture-healing rate. | Juice cannot be preserved. |
-| Arlan | 9 sp | Poultice cures 1–6 (wild) or 4–9 (domestic) hits of bruise/concussion; root is a decongestant (+20 RR vs. colds, 5x respiratory recovery). | Species debated alongside Arlian's Slipper. |
-| Arlian's Slipper | 1 bp | Boiled root vapor: +20 RR vs. cold, 5x respiratory recovery rate. | Considered by some the same species as Arlan. |
-| Arnuminas | 6 bp | Doubles healing rate for bruises, sprains, and pulled tendons; reduces swelling. | Dried/salve form less effective than fresh. |
-| Arunya | 2 bp | Root juice causes deep sleep; 1 hour of sleep equals 4 hours' rest; used in surgery as an anaesthetic. | Addictive after 2+ consecutive days of use. |
-| Asp Glands | 100 gp | Large doses (2–3) are a powerful organ restorer. | Side effect: fits of madness recurring over the following days. |
-| Athelas ("Kingsfoil") | Up to 300 gp | Eases pain and mental suffering; cures diseases; neutralizes minor poisons; defeats the Black Breath; slows major poisons; triples healing rate on any wound. | By the late Third Age, Gondorians believed it had only a pleasant scent and mild headache-curing use, having forgotten its true power. Power is "seemingly unbounded" in the hands of a rightful King. |
-| Attanar | 8 gp | Poultice reduces fever. | Streamside moss. |
-| Avhail | 3 bp | Fruit is the base ingredient of biotaille brandy. | No direct healing effect. |
-| Balaak | — | 4 oz dose heals even the most badly shattered bone. | Tidal-marsh reed. |
-| Barani | 2 bp | Tea reduces nausea and vomiting. | Common wild ground plant. |
-| Black Clover | 25 gp | Poison. Pollen causes burning lungs, coughing, vomiting; prolonged exposure can kill. | Refined into Drúedain hunting-dart poison. |
-| Black Vines | 205 gp | Poison. Contact causes euphoric paralysis while the vine smothers the victim; death in 2–20 rounds unless aided. | — |
-| Bodezlist ("Daggerleaf") | 4 gp | Heart-tissue water source equal to a day's water ration. | The plant's 1–6 or 1–10+20 dagger-equivalent cuts to anyone blundering in are a real hazard, not a folk belief. |
-| Bog-land Grass | 1 bp | Fibers woven into waterproof rope/baskets. | Invasive marsh weed; no medicinal use. |
-| Blue Pine | 1 cp | Edible seeds (pine nuts), minor nutrition. | Wood valued separately for tannic-acid preservative qualities (see Woods). |
-| Boneset | 14 gp | Triples fracture-healing rate (root, fresh or dried). | Multiple doses do not stack. |
-| Boskone | 78 gp | Inhaled powder grants heightened/Awareness senses for 10–20 rounds. | Highly addictive; severe headache (–30) follows for hours. |
-| Bright Blue Eyes | — | Tea from 25 flowers grants Elf-sharp vision for 3 hours, once per day. | Cannot be stored without losing potency. |
-| Caj | 10 gp | Tea halves spellcaster Power Point recovery time for 2 days. | 5% cumulative monthly chance of fatal "Long Path" euphoric death-wish. |
-| Carefree Mustard | 10 gp | Seed plaster heals superficial wounds within an hour; soothes deeper pain. | Seeds store; plaster must be used immediately. |
-| Cicino | 7 gp | +75 disease RR for Ents/Huorns/Trees; +40 for humans. | Must soak 10 days in mineral spring water first. |
-| Coraco | 85 gp | Juice heals 2–20 hits (8 oz dose). | Labor-intensive to harvest. |
-| Craeg-cerflun | 600 gp | Poison/petrification. Boiled root/leaf juice or flower mist; effects range from sleep to coma to partial/total petrification depending on RR result. | — |
-| Culan | 50 gp | Antispasmodic; reduces certain poison effects. | Imported powder/tincture. |
-| Curfalaka | 5 gp | Fruit heals muscle injuries. | Swamp-jungle shrub. |
-| Darsurion | 35 bp | Rubbed leaf heals 1–6 hits (concussion). | Rocky-slope shrub. |
-| Deadly Milk-White Trumpet ("Datura") | 1 sp | Poison. Pollen causes blindness/nausea/madness; seeds cause battle-euphoria (1 seed) up to lethal doses (kills Men/Hobbits at 2+, Dwarves at 3+, Orcs at 10+; Elves immune). | — |
-| Delrean | 9 sp | Leaf acts as insect repellent; attackers must RR vs. 7th-level shroud. | Bark makes a pleasant drink. |
-| Dragul | 25 gp | Tea grants +10 to observation-based maneuvers for ~1 hour. | Addictive with regular use; severe withdrawal. |
-| Dwarves' Eyebright | 3 gp | Tea grants +50 to dim/dark-condition sighting (up to 50' infravision for Men). | Habitual users develop violet-tinted eye-whites. |
-| Elbin's Basket (Elben's Basket) | 10 gp | Root extract doubles the drinker's action speed for 1 round. | Difficult to extract. |
-| Elendil's Basket ("Elendil's Spear") | 8 gp | Root liquid slows poison 10x; purifies foul water; effect lasts 12 hrs. | Rare red tundra flower. |
-| Eredena | — | Buds spike heart rate, strength, speed, and thought. | Genuinely dangerous: failed RR vs. 20th-level poison can cause fainting, heart attack, or death. Ents do not know its effect on humans. |
-| Faghiu | 330 gp | Love-potion juice; victim will not harm the giver for 1–100 days and will serve them faithfully. | High-altitude flower. |
-| Feduilas | 11 sp | +20 RR vs. Mentalism/Essence attacks for 1–5 hours. | –10 agility/quickness during effect; mildly addictive intoxicant. |
-| Fleabane | 3 bp | Repels bloodsucking insects and pests (95% fresh juice, 80% powder). | — |
-| Frostheal ("Jojojopo") | 27 gp | Cures frostbite. | High-altitude alpine herb. |
-| Golden Cress | 4 gp | Ointment closes and heals 1–5 hits of bleeding wounds in 1–5 rounds. | Wound will not reopen once closed. |
-| Gorfang ("Dread-beard") | 150 gp | Poison. Reddish mist causes sleep; juice can be fatal. | — |
-| Gumumiti leaves ("Welwal") | 1 gp | Reduces stun duration by 3 rounds. | From the teak tree (see Woods). |
-| Haruella | 250 gp | Used against the Undead (specific mechanic against wights). | Formula is a deep secret. |
-| Harwite | — | Heals 10–50 hits when chewed; filter/ingredient in Ent Draughts. | Forest-floor moss. |
-| Healer's Chamomile | 7 gp | Triples healing rate during 2–12 hour induced sleep. | More than 2 doses in 3 days risks permanent impairment (01–25 chance per repeat dose). Patient wakes ravenous and irritable. |
-| Hiam Moss | 9 gp | Mood elevator; sustains one person a full day without food. | 1–5% chance of fatal first-use allergic reaction; maximum 4 consecutive days' use. |
-| Hopper Mushrooms ("Tarnas" / "False Tarnas") | 220 gp | Tea repairs any organ damage. | Often confused with True Tarnas due to shared nickname. Causes 1–10 hours of nausea (–50) as a side effect. |
-| Hrast | 3 gp | Nourishing fruit; sustains a traveler nearly a full day. | Least common of three Gaj tree species. |
-| Karfar | 150 gp | Poison. Pasty, lethal poison from Juha tree leaves; easy to apply to weapons or food. | — |
-| Kelventari | 10 gp | Berry juice heals 3rd-degree burns fully, lesser burns 1–10 hits; eliminates scarring. | Rare; short fruiting season. |
-| Kirtir | 5 gp | +10 Quickness for 1 hour (with –5 Agility); can cause weight loss in smaller doses. | After-effect: –30 Constitution bonus for 1–10 hours, total exhaustion; overdose risks hallucination/seizure/death. |
-| Kiseoboba ("Sourberry") | 1 sp | Numbs the sensation of thirst (does not replace actual water need). | Users can mistakenly believe they no longer need water — a real, stated danger of the herb. 5th-level RR (Intuition-modified) to avoid the false confidence. |
-| Klytun | 27 gp | Poison. Root paste induces 1–10 day catatonic trance. | — |
-| Lainimit leaves ("Welwal") | 1 gp | Reduces stun duration by 2 rounds. | From the mahogany tree. |
-| Latha | 10 sp | +10 RR vs. disease; heals 12 hits. | Mild analgesic; good for headaches and toothaches. |
-| Lawrim | 10 gp | Skin contact causes itchy rash/numbness; boiled and squeezed yields an oily level-2 poison causing shock then temporary paralysis. | — |
-| Lemsang ("Way-throne" / "Great-meal") | 4 gp | 1 lb feeds a person for a week. | Associated in folk-tale with Lembas, but unrelated. |
-| Lichen Gloriosa ("Loth-nu-Fuin") | 10 gp | Sharpens blades to cut stone without resharpening. | Must be used immediately on gathering; cannot be stored. |
-| Lothfelag ("Cave-flower" / "Durin's Tears") | 1,000 gp | Preserves living tissue; absolves pain; can restore lost life. | Exceptionally rare; subject of Dwarvish legend and verse. |
-| Lothgalen / Loth Nenond ("Green-flower") | 240 gp | Secretion (Nen Calgalen) is a deadly injected poison causing burning agony, paralysis, and sometimes death. Vines also make exceptionally strong rope. | Dwarves generally scorn its use as a poison even in war. |
-| Lus | 3 gp | Poison. Fast-acting; first symptom is always blindness; severity scales from temporary blindness to death by RR margin. | — |
-| Madarch ("Pelenaur" / "Encircling Fire") | 100 gp | Diluted juice heals all cuts/damaged blood vessels within 2 hours. | Undiluted use reopens wounds and can cause fatal vein rupture — a real "more is worse" trap flagged in the text as a moral about greed. |
-| Madwort | 26 gp | Poison. Paste causes 11–20 rounds of madness; severe cases cause permanent Reasoning stat loss. | — |
-| Melem Loza ("Balm Vine") | 150 gp | Halves 2nd-degree-or-less burn effects; doubles effect of healing magic used alongside it. | Rare; difficult to distinguish from similar vines. |
-| Mirenna | 10 gp | Berry juice heals 10 hits instantly. | Warriors carry one between cheek and teeth for emergency use. |
-| Miretar's Crown | 24 gp | Stops bleeding when laid across a wound. | Rare high-meadow flower. |
-| Nelthandon | 1 gp | Powerful emetic, whether boiled or eaten raw. | — |
-| Numenelos | 100 gp | Nerve regeneration and repair. | Moss from the White Tree's base at Fornost. |
-| Phacalus | — | Permanently raises Presence/Intuition/Intelligence (RM: Presence/Reasoning/Intuition/Empathy/Memory) by 1 each, up to stat cap. | 35% chance of severe negative reaction per dose — toxic coma or allergic reaction ranging from rash to death. |
-| Pipeweed ("Galenas" / "Leaf" / "Westmansweed") | 4 sp | Recreational smoking herb. | Brought from Númenor; popularized in the Shire by Tobold "Old Toby" Hornblower c. T.A. 2700. |
-| Rivertraveller ("Gort") | 12 gp | Raises Presence for 2 hours (then –50 for 1–10 hours). | Euphoric stimulant/hallucinogen; used in Breffraen chieftain-selection rites. |
-| Rose Trees (Mir-melellen nectar) | 50 gp | Nectar grants +25 to enchantment spells cast on a covered object; cleanses poison from the body. | Hedges form impassable thorny barriers. |
-| Sailchas | 50 gp | +10 morale, +10 RR, +5 DB for 3–7 days while worn. | Believed to be a harbinger of good luck by Cardolan folk. |
-| Sarah-Pokes-Her-Head | — | Aged root (1 lunar cycle) sustains 3 people for a week. | Root is bitter and burning before aging — a real property, not a misconception. Related to jack-in-the-pulpit. |
-| Sha | 10 gp | Powder grants infravision (up to 300', 1–5 rounds at a time). | Side effect: 1–5 days of severe diarrhea beginning 11–20 hours after use. |
-| Silraen | 35 sp | Powerful analgesic. | Side effect: drowsiness. |
-| Sindoluin | 45 sp | Anti-coagulant tincture. | Small blue flower. |
-| Slird | 34 gp | Poison. Fast-acting (level 2) circulatory poison; paralyzes 1–6 extremities for 1–100 days. | Also listed under Woods (the Slird tree's fruit; see Section 6.5). |
-| Splayfoot Goodwort | 23 gp | Mashed seeds instill confidence and purpose in good characters. | Causes dizziness/confusion (–50, 1–4 hours) specifically when given to evil beings — an intentional moral-alignment effect. Marsh plant near the Gladden Fields. |
-| Suranie | 2 gp | Berry relieves fainting (equivalent to 1-round stun relief). | "Smelling salts" equivalent. |
-| Sweet Sorrel | — | Cures lung/throat/airway ailments; antidote to poisonous gases; relieves lung-spasms; breaks certain trance/sleep states (see White Mountain Poppy). | — |
-| Tartec | 4 sp | Refined Tartella — deeper euphoria at 1/4 dose. | Permanently reduces Reasoning/Intelligence by 1 per dose; faster and worse addiction than Tartella. |
-| Tartella | 4 sp | Euphoric-relaxant; 1–10 hours of euphoria. | Tolerance builds after 2–5 doses; severe withdrawal (nausea, headaches, chills, seizures). |
-| Teldalion | 5 gp | Poultice reduces inflammation. | Found only in deep forests. |
-| Touch-grass | 1 bp | Changes shape on touch by different races for 1 hour (scouting/tracking tool). | Inedible. |
-| True Tarnas | 95 gp | Boiled bulb heals any organ damage. | Often confused with Hopper Mushrooms ("False Tarnas") due to shared common name. Only the dormant bulb has medicinal value, not the flower. |
-| Tulaxar | 75 gp | Styptic — stops all bleeding within 1–10 rounds. | Healer's garden herb. |
-| Tyr-fira | 1,200 gp | Said to be life-restoring if given within 56 days of death. | Possibly extinct by the book's present day — "purely a matter of conjecture" per the text. |
-| White Lily | 2 sp | Used to brew Meathran (Dunnish national drink); nectar used in Cranor manufacture (see Metals). | — |
-| White Mountain Poppy | 75 gp | Single dose: trance state, –100 all actions but doubles detection/information-spell range and effect. Double dose: deep aware sleep. Triple dose: 6–12 hour unwakeable sleep. | Highly addictive. Sweet Sorrel breaks the trance in 4–10 rounds. |
-| White-Berried Yew | 103 gp | Poison when ripe. Historically used for honor-suicide; unripe berries merely induce vomiting. | — |
-| Wight Orchid | — | Root induces astral-projection-like trance (range 10 mi/level); spirit can pass non-magical barriers. | Genuinely risky: RR failures can strand or "lose" the spirit, killing the body in 2–12 days. |
-| Wild Persimmons | 3 sp | Edible fruit, low nutrition (100 needed for a meal). | Anduin Valley riverside tree. |
-| Winclamit | 100 gp | Heals 3–300 hits (boiled fruit). | Does not thrive where timber has been heavily logged. |
-| Witan ("Drugo-sreca" / "Second Chance") | 15 gp | Relieves 2 rounds of stun when swallowed. | Causes excessive spitting as a side effect of chewing. Carried by fighters of the Bozishnarod. |
-| Wolfstooth | 5 gp | Poison. Root paste causes irregular heartbeat; moderate exposure damages Constitution (–15 to –20 temporary); severe exposure can cause fatal heart failure. | — |
-| Yellow Hemlock | 3 sp | Resin stops bleeding on contact immediately, any severity. | Tree also listed in Section 6.5 (Woods); wood used for carving/laminating. |
+| Akbutege | 25 gp | `hS6S-leaf/eat-25gp` | Hot and humid; short grass; Southern Endor; Very Hard (6) | Eating the leaf heals 1–10 hits. | Laurel-family shrub, southern wetlands. |
+| Alambas | 10 gp | `mS3SW-grass/crush-10gp` | Mild temperate; short grass; South-western Endor; Light (3) | Crushed-grass juice heals 4 sq ft of even 3rd-degree burns. | Succulent grass. |
+| Aloe | 5 bp | `tH5U-leaf/salve-5bp` | Cool temperate; heath/scrub; Universal; Hard (5) | Juice heals 1–4 hits (5/dose for burns); only 20% effective on major wounds; doubles minor cut/burn healing rate; mild anesthetic. | Cultivated in gardens in the North. |
+| Arfandas | 2 sp | `cF6N/NW-stem/apply-2sp` | Cold; freshwater coasts & banks; Northern Endor, North-western Endor; Very Hard (6) | Poultice doubles fracture-healing rate. | Juice cannot be preserved. |
+| Arkasu | 12 gp | `mT2M-mix/salve-12gp` | Mild temperate; tall grass; Central Endor; Easy (2) | Salve of three or four eastern herbs: antiseptic; heals 2–12 hits; large open wounds heal at 1.5x speed; surface anaesthetic and analgesic. | A favorite of travellers. |
+| Arlan | 9 sp | `tT2W-leaf/apply-9sp` | Cool temperate; tall grass; Western-most Endor; Easy (2) | Poultice cures 1–6 (wild) or 4–9 (domestic) hits of bruise/concussion; root is a decongestant (+20 RR vs. colds, 5x respiratory recovery). | Species debated alongside Arlian's Slipper. |
+| Arlian's Slipper | 1 bp | `cM7U-root/boil, inhale-1bp` | Cold; mountain; Universal; Extremely Hard (7) | Boiled root vapor: +20 RR vs. cold, 5x respiratory recovery rate. | Considered by some the same species as Arlan. |
+| Arnuminas | 6 bp | `mS2NW-leaf/apply-6bp` | Mild temperate; short grass; North-western Endor; Easy (2) | Doubles healing rate for bruises, sprains, and pulled tendons; reduces swelling. | Dried/salve form less effective than fresh. |
+| Arunya | 2 bp | `mS4U-root/boil, drink-2bp` | Mild temperate; short grass; Universal; Medium (4) | Root juice causes deep sleep; 1 hour of sleep equals 4 hours' rest; used in surgery as an anaesthetic. | Addictive after 2+ consecutive days of use. |
+| Asp Glands | 100 gp | `mDT2M-gland/eat-100gp` | Mild temperate; desert, tall grass; Central Endor; Easy (2) | Large doses (2–3) are a powerful organ restorer. | Side effect: fits of madness recurring over the following days. |
+| Athelas ("Kingsfoil") | Up to 300 gp | `tC5W-leaf/to 300gp` | Cool temperate; coniferous forest; Western-most Endor; Hard (5) | Eases pain and mental suffering; cures diseases; neutralizes minor poisons; defeats the Black Breath; slows major poisons; triples healing rate on any wound. | By the late Third Age, Gondorians believed it had only a pleasant scent and mild headache-curing use, having forgotten its true power. Power is "seemingly unbounded" in the hands of a rightful King. |
+| Attanar | 8 gp | `tF1U-moss/poultice-8gp` | Cool temperate; freshwater coasts & banks; Universal; Routine (1) | Poultice reduces fever. | Streamside moss. |
+| Avhail | 3 bp | `mS2M-fruit/eat-3bp` | Mild temperate; short grass; Central Endor; Easy (2) | Fruit is the base ingredient of biotaille brandy. | No direct healing effect. |
+| Balaak | 45 gp | `hO5S-stalk/brew-45gp` | Hot and humid; ocean/saltwater shores; Southern Endor; Hard (5) | 4 oz dose heals even the most badly shattered bone. | Tidal-marsh reed. |
+| Barani | 2 bp | `tHC1N-leaves/drink tea-2bp` | Cool temperate; heath/scrub, coniferous forest; Northern Endor; Routine (1) | Tea reduces nausea and vomiting. | Common wild ground plant. |
+| Black Clover | 25 gp | `mT7M-pollen/paste-25gp` | Mild temperate; tall grass; Central Endor; Extremely Hard (7) | Poison. Pollen causes burning lungs, coughing, vomiting; prolonged exposure can kill. | Refined into Drúedain hunting-dart poison. |
+| Black Vines | 205 gp | `cC9NW-leaf/liquid-205gp` | Cold; coniferous forest; North-western Endor; Absurd (9) | Poison. Contact causes euphoric paralysis while the vine smothers the victim; death in 2–20 rounds unless aided. | — |
+| Bodezlist ("Daggerleaf") | 4 gp | `sH3S-heart tissue/eat-4gp` | Semi-arid; heath/scrub; Southern Endor; Light (3) | Heart-tissue water source equal to a day's water ration. | The plant's 1–6 or 1–10+20 dagger-equivalent cuts to anyone blundering in are a real hazard, not a folk belief. |
+| Bog-land Grass | 1 bp | `mS1W-fibers, weave-1bp` | Mild temperate; short grass; Western-most Endor; Routine (1) | Fibers woven into waterproof rope/baskets. | Invasive marsh weed; no medicinal use. |
+| Blue Pine | 1 cp | `cC2NW-seed/ingest-1cp` | Cold; coniferous forest; North-western Endor; Easy (2) | Edible seeds (pine nuts), minor nutrition. | Wood valued separately for tannic-acid preservative qualities (see Woods). |
+| Boneset | 14 gp | `tM4W-root/eat-14gp` | Cool temperate; mountain; Western-most Endor; Medium (4) | Triples fracture-healing rate (root, fresh or dried). | Multiple doses do not stack. |
+| Boskone | 78 gp | `tH8W-powder/inhale-78gp` | Cool temperate; heath/scrub; Western-most Endor; Sheer Folly (8) | Inhaled powder grants heightened/Awareness senses for 10–20 rounds. | Highly addictive; severe headache (–30) follows for hours. |
+| Bright Blue Eyes | 15 gp | `mS8W-flower/boil, drink-15gp` | Mild temperate; short grass; Western-most Endor; Sheer Folly (8) | Tea from 25 flowers grants Elf-sharp vision for 3 hours, once per day. | Cannot be stored without losing potency. |
+| Caj | 10 gp | `sH5S-nodules/brew-10gp` | Semi-arid; heath/scrub; Southern Endor; Hard (5) | Tea halves spellcaster Power Point recovery time for 2 days. | 5% cumulative monthly chance of fatal "Long Path" euphoric death-wish. |
+| Carefree Mustard | 10 gp | `mC8W-seed/poultice-10gp` | Mild temperate; coniferous forest; Western-most Endor; Sheer Folly (8) | Seed plaster heals superficial wounds within an hour; soothes deeper pain. | Seeds store; plaster must be used immediately. |
+| Cicino | 7 gp | `mD3M-herb/soak-7gp` | Mild temperate; deciduous/mixed forest; Central Endor; Light (3) | +75 disease RR for Ents/Huorns/Trees; +40 for humans. | Must soak 10 days in mineral spring water first. |
+| Coraco | 85 gp | `sD2S-berries/juice-85gp` | Semi-arid; deciduous/mixed forest; Southern Endor; Easy (2) | Juice heals 2–20 hits (8 oz dose). | Labor-intensive to harvest. |
+| Craeg-cerflun | 600 gp | `tM8W-roots/leaves, extract-600gp` | Cool temperate; mountain; Western-most Endor; Sheer Folly (8) | Poison/petrification. Boiled root/leaf juice or flower mist; effects range from sleep to coma to partial/total petrification depending on RR result. | — |
+| Culan | 50 gp | `sA7S-powder/tincture, swallow-50gp` | Semi-arid; alpine; Southern Endor; Extremely Hard (7) | Antispasmodic; reduces certain poison effects. | Imported powder/tincture. |
+| Curfalaka | 5 gp | `hDJ6S-fruit/eat-5gp` | Hot and humid; deciduous/mixed forest, jungle/rain forest; Southern Endor; Very Hard (6) | Fruit heals muscle injuries. | Swamp-jungle shrub. |
+| Darsurion | 35 bp | `cM5U-leaf/rub-35bp` | Cold; mountain; Universal; Hard (5) | Rubbed leaf heals 1–6 hits (concussion). | Rocky-slope shrub. |
+| Deadly Milk-White Trumpet ("Datura") | 1 sp | `mD3W-seed powder, eat-1sp` | Mild temperate; deciduous/mixed forest; Western-most Endor; Light (3) | Poison. Pollen causes blindness/nausea/madness; seeds cause battle-euphoria (1 seed) up to lethal doses (kills Men/Hobbits at 2+, Dwarves at 3+, Orcs at 10+; Elves immune). | — |
+| Delrean | 9 sp | `tC4NW-bark/apply-9sp` | Cool temperate; coniferous forest; North-western Endor; Medium (4) | Leaf acts as insect repellent; attackers must RR vs. 7th-level shroud. | Bark makes a pleasant drink. |
+| Din Fuinen | 2 gp | `mD6W-moss oil. inhale-2gp` | Mild temperate; deciduous/mixed forest; Western-most Endor; Very Hard (6) | Poison. When ripe, the moss exudes a volatile oil under a resting body that causes amnesia (1–100 days), rarely permanent. | S. "Night's Silences". Carpets rocks and forest slopes of Mirkwood. |
+| Dragul | 25 gp | `hD4S-root/brew-25gp` | Hot and humid; deciduous/mixed forest; Southern Endor; Medium (4) | Tea grants +10 to observation-based maneuvers for ~1 hour. | Addictive with regular use; severe withdrawal. |
+| Dwarves' Eyebright | 3 gp | `tA6W-flower, brew-3gp` | Cool temperate; alpine; Western-most Endor; Very Hard (6) | Tea grants +50 to dim/dark-condition sighting (up to 50' infravision for Men). | Habitual users develop violet-tinted eye-whites. |
+| Elbin's Basket (Elben's Basket) | 10 gp | `tS8NW-root/boil, drink-10gp` | Cool temperate; short grass; North-western Endor; Sheer Folly (8) | Root extract doubles the drinker's action speed for 1 round. | Difficult to extract. |
+| Elendil's Basket ("Elendil's Spear") | 8 gp | `fH7N-Root/brew-8gp` | Severe cold; heath/scrub; Northern Endor; Extremely Hard (7) | Root liquid slows poison 10x; purifies foul water; effect lasts 12 hrs. | Rare red tundra flower. |
+| Eredena | 1 sp | `mD5M-bud/chew-1sp` | Mild temperate; deciduous/mixed forest; Central Endor; Hard (5) | Buds spike heart rate, strength, speed, and thought. | Genuinely dangerous: failed RR vs. 20th-level poison can cause fainting, heart attack, or death. Ents do not know its effect on humans. |
+| Faghiu | 330 gp | `fM9NW-flower/brew-330gp` | Severe cold; mountain; North-western Endor; Absurd (9) | Love-potion juice; victim will not harm the giver for 1–100 days and will serve them faithfully. | High-altitude flower. |
+| Feduilas | 11 sp | `mD5NW-flower, dry/smoke-11sp` | Mild temperate; deciduous/mixed forest; North-western Endor; Hard (5) | +20 RR vs. Mentalism/Essence attacks for 1–5 hours. | –10 agility/quickness during effect; mildly addictive intoxicant. |
+| Fleabane | 3 bp | `tM4W-juice/powder,apply-3bp` | Cool temperate; mountain; Western-most Endor; Medium (4) | Repels bloodsucking insects and pests (95% fresh juice, 80% powder). | — |
+| Frostheal ("Jojojopo") | 27 gp | `fG6W-leaves, poultice-27gp` | Severe cold; glacier/snowfield; Western-most Endor; Very Hard (6) | Cures frostbite. | High-altitude alpine herb. |
+| Golden Cress | 4 gp | `mF4W-herb, dry/ointment-4gp` | Mild temperate; freshwater coasts & banks; Western-most Endor; Medium (4) | Ointment closes and heals 1–5 hits of bleeding wounds in 1–5 rounds. | Wound will not reopen once closed. |
+| Gorfang ("Dread-beard") | 150 gp | `mU5W-juice. inhale-150gp` | Mild temperate; underground; Western-most Endor; Hard (5) | Poison. Reddish mist causes sleep; juice can be fatal. | — |
+| Gumumiti leaves ("Welwal") | 1 gp | `hDJ3S-leaf/eat-1gp` | Hot and humid; deciduous/mixed forest, jungle/rain forest; Southern Endor; Light (3) | Reduces stun duration by 3 rounds. | From the teak tree (see Woods). |
+| Haruella | 250 gp | `mD7NW-potion, drink-250gp` | Mild temperate; deciduous/mixed forest; North-western Endor; Extremely Hard (7) | Used against the Undead (specific mechanic against wights). | Formula is a deep secret. |
+| Harwite | 1 sp | `mD2M-moss/chew or bandage-1sp` | Mild temperate; deciduous/mixed forest; Central Endor; Easy (2) | Heals 10–50 hits when chewed; filter/ingredient in Ent Draughts. | Forest-floor moss. |
+| Healer's Chamomile | 7 gp | `mS4W-flowers, brew-7gp` | Mild temperate; short grass; Western-most Endor; Medium (4) | Triples healing rate during 2–12 hour induced sleep. | More than 2 doses in 3 days risks permanent impairment (01–25 chance per repeat dose). Patient wakes ravenous and irritable. |
+| Hiam Moss | 9 gp | `cC6NW-fungus/brew-9gp` | Cold; coniferous forest; North-western Endor; Very Hard (6) | Mood elevator; sustains one person a full day without food. | 1–5% chance of fatal first-use allergic reaction; maximum 4 consecutive days' use. |
+| Hopper Mushrooms ("Tarnas" / "False Tarnas") | 220 gp | `hJ6M-nodule/brew-220gp` | Hot and humid; jungle/rain forest; Central Endor; Very Hard (6) | Tea repairs any organ damage. | Often confused with True Tarnas due to shared nickname. Causes 1–10 hours of nausea (–50) as a side effect. |
+| Hrast | 3 gp | `sD6S-fruit/eat-3gp` | Semi-arid; deciduous/mixed forest; Southern Endor; Very Hard (6) | Nourishing fruit; sustains a traveler nearly a full day. | Least common of three Gaj tree species. |
+| Karfar | 150 gp | `sD7S-leaves/paste-150gp` | Semi-arid; deciduous/mixed forest; Southern Endor; Extremely Hard (7) | Poison. Pasty, lethal poison from Juha tree leaves; easy to apply to weapons or food. | — |
+| Kelventari | 10 gp | `tT7U-berry/rub-10gp` | Cool temperate; tall grass; Universal; Extremely Hard (7) | Berry juice heals 3rd-degree burns fully, lesser burns 1–10 hits; eliminates scarring. | Rare; short fruiting season. |
+| Kirtir | 5 gp | `cC3NW-buds/dry,crush, inhale-5gp` | Cold; coniferous forest; North-western Endor; Light (3) | +10 Quickness for 1 hour (with –5 Agility); can cause weight loss in smaller doses. | After-effect: –30 Constitution bonus for 1–10 hours, total exhaustion; overdose risks hallucination/seizure/death. |
+| Kiseoboba ("Sourberry") | 1 sp | `sH1S-berries/eat-1sp` | Semi-arid; heath/scrub; Southern Endor; Routine (1) | Numbs the sensation of thirst (does not replace actual water need). | Users can mistakenly believe they no longer need water — a real, stated danger of the herb. 5th-level RR (Intuition-modified) to avoid the false confidence. |
+| Klytun | 27 gp | `sH2S-root/paste-27gp` | Semi-arid; heath/scrub; Southern Endor; Easy (2) | Poison. Root paste induces 1–10 day catatonic trance. | — |
+| Lainimit leaves ("Welwal") | 1 gp | `hDJ2S-leaf/eat-1gp` | Hot and humid; deciduous/mixed forest, jungle/rain forest; Southern Endor; Easy (2) | Reduces stun duration by 2 rounds. | From the mahogany tree. |
+| Latha | 10 sp | `cF4N-stem/ingest-10sp` | Cold; freshwater coasts & banks; Northern Endor; Medium (4) | +10 RR vs. disease; heals 12 hits. | Mild analgesic; good for headaches and toothaches. |
+| Lawrim | 10 gp | `fM7NW-lichen/liquid-10gp` | Severe cold; mountain; North-western Endor; Extremely Hard (7) | Skin contact causes itchy rash/numbness; boiled and squeezed yields an oily level-2 poison causing shock then temporary paralysis. | — |
+| Lemsang ("Way-throne" / "Great-meal") | 4 gp | `tU5NW-mushroom/ingest-4gp` | Cool temperate; underground; North-western Endor; Hard (5) | 1 lb feeds a person for a week. | Associated in folk-tale with Lembas, but unrelated. |
+| Lichen Gloriosa ("Loth-nu-Fuin") | 10 gp | `mD7W-lichen. pick/sharpen-10gp` | Mild temperate; deciduous/mixed forest; Western-most Endor; Extremely Hard (7) | Sharpens blades to cut stone without resharpening. | Must be used immediately on gathering; cannot be stored. |
+| Lothfelag ("Cave-flower" / "Durin's Tears") | 1,000 gp | `mU9NW-flower. eat-1000gp` | Mild temperate; underground; North-western Endor; Absurd (9) | Preserves living tissue; absolves pain; can restore lost life. | Exceptionally rare; subject of Dwarvish legend and verse. |
+| Lothgalen / Loth Nenond ("Green-flower") | 240 gp | `mU3NW-liquid, inject-240gp` | Mild temperate; underground; North-western Endor; Light (3) | Secretion (Nen Calgalen) is a deadly injected poison causing burning agony, paralysis, and sometimes death. Vines also make exceptionally strong rope. | Dwarves generally scorn its use as a poison even in war. |
+| Lus | 3 gp | `tT3NW-flower/paste-3gp-lvl 4` | Cool temperate; tall grass; North-western Endor; Light (3) | Poison. Fast-acting; first symptom is always blindness; severity scales from temporary blindness to death by RR margin. | — |
+| Madarch ("Pelenaur" / "Encircling Fire") | 100 gp | `mU6NW-juice, mix/drink-100gp` | Mild temperate; underground; North-western Endor; Very Hard (6) | Diluted juice heals all cuts/damaged blood vessels within 2 hours. | Undiluted use reopens wounds and can cause fatal vein rupture — a real "more is worse" trap flagged in the text as a moral about greed. |
+| Madwort | 26 gp | `tW6W-leaves, paste-26gp` | Cool temperate; waste; Western-most Endor; Very Hard (6) | Poison. Paste causes 11–20 rounds of madness; severe cases cause permanent Reasoning stat loss. | — |
+| Melem Loza ("Balm Vine") | 150 gp | `sH6S-sap/salve-150gp` | Semi-arid; heath/scrub; Southern Endor; Very Hard (6) | Halves 2nd-degree-or-less burn effects; doubles effect of healing magic used alongside it. | Rare; difficult to distinguish from similar vines. |
+| Mirenna | 10 gp | `cM8U-berry, eat-10gp` | Cold; mountain; Universal; Sheer Folly (8) | Berry juice heals 10 hits instantly. | Warriors carry one between cheek and teeth for emergency use. |
+| Miretar's Crown | 24 gp | `tA8U-flower, apply-24gp` | Cool temperate; alpine; Universal; Sheer Folly (8) | Stops bleeding when laid across a wound. | Rare high-meadow flower. |
+| Nelthandon | 1 gp | `tS4NW-plant, eat-1gp` | Cool temperate; short grass; North-western Endor; Medium (4) | Powerful emetic, whether boiled or eaten raw. | — |
+| Numenelos | 300 gp | `tD9NW-moss, eat-300gp` | Cool temperate; deciduous/mixed forest; North-western Endor; Absurd (9) | Nerve regeneration and repair. | Moss from the White Tree's base at Fornost. |
+| Phacalus | 35 gp | `mF3M-root, dry/swallow-35gp` | Mild temperate; freshwater coasts & banks; Central Endor; Light (3) | Permanently raises Presence/Intuition/Intelligence (RM: Presence/Reasoning/Intuition/Empathy/Memory) by 1 each, up to stat cap. | 35% chance of severe negative reaction per dose — toxic coma or allergic reaction ranging from rash to death. |
+| Pipeweed ("Galenas" / "Leaf" / "Westmansweed") | 4 sp | `mS3U-leaves, dry/ferment/smoke -4sp` | Mild temperate; short grass; Universal; Light (3) | Recreational smoking herb. | Brought from Númenor; popularized in the Shire by Tobold "Old Toby" Hornblower c. T.A. 2700. |
+| Rivertraveller ("Gort") | 12 gp | `mS3M-leaf. crush/inhale-12gp` | Mild temperate; short grass; Central Endor; Light (3) | Raises Presence for 2 hours (then –50 for 1–10 hours). | Euphoric stimulant/hallucinogen; used in Breffraen chieftain-selection rites. |
+| Rose Trees (Mir-melellen nectar) | 50 gp | `mD7W-nectar, drink-50gp` | Mild temperate; deciduous/mixed forest; Western-most Endor; Extremely Hard (7) | Nectar grants +25 to enchantment spells cast on a covered object; cleanses poison from the body. | Hedges form impassable thorny barriers. |
+| Sailchas | 50 gp | `tS8NW-flower/wear-50gp` | Cool temperate; short grass; North-western Endor; Sheer Folly (8) | +10 morale, +10 RR, +5 DB for 3–7 days while worn. | Believed to be a harbinger of good luck by Cardolan folk. |
+| Sarah-Pokes-Her-Head | 12 gp | `mD7NW-root/age, eat-12gp` | Mild temperate; deciduous/mixed forest; North-western Endor; Extremely Hard (7) | Aged root (1 lunar cycle) sustains 3 people for a week. | Root is bitter and burning before aging — a real property, not a misconception. Related to jack-in-the-pulpit. |
+| Sha | 10 gp | `cH7NW-flower/powder-10gp` | Cold; heath/scrub; North-western Endor; Extremely Hard (7) | Powder grants infravision (up to 300', 1–5 rounds at a time). | Side effect: 1–5 days of severe diarrhea beginning 11–20 hours after use. |
+| Silraen | 35 sp | `mS4NW-elixir/drink-35sp` | Mild temperate; short grass; North-western Endor; Medium (4) | Powerful analgesic. | Side effect: drowsiness. |
+| Sindoluin | 45 sp | `mS6NW-tincture/swallow-45sp` | Mild temperate; short grass; North-western Endor; Very Hard (6) | Anti-coagulant tincture. | Small blue flower. |
+| Slird | 34 gp | `sD3S-paste/inject-34gp` | Semi-arid; deciduous/mixed forest; Southern Endor; Light (3) | Poison. Fast-acting (level 2) circulatory poison; paralyzes 1–6 extremities for 1–100 days. | Also listed under Woods (the Slird tree's fruit; see Section 6.5). |
+| Splayfoot Goodwort | 23 gp | `mF6W-seeds, dilute/drink-23gp` | Mild temperate; freshwater coasts & banks; Western-most Endor; Very Hard (6) | Mashed seeds instill confidence and purpose in good characters. | Causes dizziness/confusion (–50, 1–4 hours) specifically when given to evil beings — an intentional moral-alignment effect. Marsh plant near the Gladden Fields. |
+| Suranie | 2 gp | `tF3SW-berry/ingest-2gp` | Cool temperate; freshwater coasts & banks; South-western Endor; Light (3) | Berry relieves fainting (equivalent to 1-round stun relief). | "Smelling salts" equivalent. |
+| Sweet Sorrel | 3 gp | `tC5W-leaves, boil/inhale-3gp` | Cool temperate; coniferous forest; Western-most Endor; Hard (5) | Cures lung/throat/airway ailments; antidote to poisonous gases; relieves lung-spasms; breaks certain trance/sleep states (see White Mountain Poppy). | — |
+| Tartec | 4 sp | `mF3W-leaf/dry, smoke -4sp` | Mild temperate; freshwater coasts & banks; Western-most Endor; Light (3) | Refined Tartella — deeper euphoria at 1/4 dose. | Permanently reduces Reasoning/Intelligence by 1 per dose; faster and worse addiction than Tartella. |
+| Tartella | 4 sp | `mF3W-leaf/dry, smoke-4sp` | Mild temperate; freshwater coasts & banks; Western-most Endor; Light (3) | Euphoric-relaxant; 1–10 hours of euphoria. | Tolerance builds after 2–5 doses; severe withdrawal (nausea, headaches, chills, seizures). |
+| Teldalion | 5 gp | `mD7NW-bark, apply-5gp` | Mild temperate; deciduous/mixed forest; North-western Endor; Extremely Hard (7) | Poultice reduces inflammation. | Found only in deep forests. |
+| Touch-grass | 1 bp | `mT2W-grass, touch-1bp` | Mild temperate; tall grass; Western-most Endor; Easy (2) | Changes shape on touch by different races for 1 hour (scouting/tracking tool). | Inedible. |
+| True Tarnas | 95 gp | `sD7S-bulb/boil-95gp` | Semi-arid; deciduous/mixed forest; Southern Endor; Extremely Hard (7) | Boiled bulb heals any organ damage. | Often confused with Hopper Mushrooms ("False Tarnas") due to shared common name. Only the dormant bulb has medicinal value, not the flower. |
+| Tulaxar | 75 gp | `cS4N-leaf/brew-75gp` | Cold; short grass; Northern Endor; Medium (4) | Styptic — stops all bleeding within 1–10 rounds. | Healer's garden herb. |
+| Tyr-fira | 1,200 gp | `fA9U-leaf/place in mouth-1200gp` | Severe cold; alpine; Universal; Absurd (9) | Said to be life-restoring if given within 56 days of death. | Possibly extinct by the book's present day — "purely a matter of conjecture" per the text. |
+| White Lily | 2 sp | `tF2NW-flower, brew-2sp` | Cool temperate; freshwater coasts & banks; North-western Endor; Easy (2) | Used to brew Meathran (Dunnish national drink); nectar used in Cranor manufacture (see Metals). | — |
+| White Mountain Poppy | 75 gp | `tA7W-powder. burn/inhale-75gp` | Cool temperate; alpine; Western-most Endor; Extremely Hard (7) | Single dose: trance state, –100 all actions but doubles detection/information-spell range and effect. Double dose: deep aware sleep. Triple dose: 6–12 hour unwakeable sleep. | Highly addictive. Sweet Sorrel breaks the trance in 4–10 rounds. |
+| White-Berried Yew | 103 gp | `cC8NW-berry/ingest-103gp` | Cold; coniferous forest; North-western Endor; Sheer Folly (8) | Poison when ripe. Historically used for honor-suicide; unripe berries merely induce vomiting. | — |
+| Wight Orchid | 300 gp | `tA8W-root, eat-300gp` | Cool temperate; alpine; Western-most Endor; Sheer Folly (8) | Root induces astral-projection-like trance (range 10 mi/level); spirit can pass non-magical barriers. | Genuinely risky: RR failures can strand or "lose" the spirit, killing the body in 2–12 days. |
+| Wild Persimmons | 3 sp | `mF4W-fruit, eat-3sp` | Mild temperate; freshwater coasts & banks; Western-most Endor; Medium (4) | Edible fruit, low nutrition (100 needed for a meal). | Anduin Valley riverside tree. |
+| Winclamit | 100 gp | `cC9N-fruit/boil,eat-100gp` | Cold; coniferous forest; Northern Endor; Absurd (9) | Heals 3–300 hits (boiled fruit). | Does not thrive where timber has been heavily logged. |
+| Witan ("Drugo-sreca" / "Second Chance") | 15 gp | `hJ5S-leaves/ingest-15gp` | Hot and humid; jungle/rain forest; Southern Endor; Hard (5) | Relieves 2 rounds of stun when swallowed. | Causes excessive spitting as a side effect of chewing. Carried by fighters of the Bozishnarod. |
+| Wolfstooth | 5 gp | `tD5W-root, eat-5gp` | Cool temperate; deciduous/mixed forest; Western-most Endor; Hard (5) | Poison. Root paste causes irregular heartbeat; moderate exposure damages Constitution (–15 to –20 temporary); severe exposure can cause fatal heart failure. | — |
+| Yellow Hemlock | 3 sp | `sD3S-resin, smear-3sp` | Semi-arid; deciduous/mixed forest; Southern Endor; Light (3) | Resin stops bleeding on contact immediately, any severity. | Tree also listed in Section 6.5 (Woods); wood used for carving/laminating. |
 
 ---
 
